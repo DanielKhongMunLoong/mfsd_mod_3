@@ -1,0 +1,379 @@
+@charset "utf-8";
+
+/* Base */
+
+html, body, h1, p
+{
+	margin: 0px;
+	padding: 0px;
+}
+
+html
+{
+	background-color: white;
+	font-family: Segoe UI Light, sans-serif, Arial;
+}
+
+body
+{
+	background-color: white;
+	max-width: 1200px; 
+	margin-left: auto;
+	margin-right: auto;
+}
+
+footer
+{
+    background-color: rgba(128, 128, 128, 0.164);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 0.9em;
+    padding: 20px;
+    color: black;
+    line-height: 2.2em;
+    gap: 20px;
+    font-family: Segoe UI Light, sans-serif, Arial;
+}
+
+footer p
+{
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+/* Navigation */
+
+nav.grid a
+{
+    font-family: Segoe UI Light, sans-serif, Arial;
+    font-size: 1.2em;
+    text-decoration: none;
+    line-height: 1.8em;
+    text-align: center;
+    display: block;
+}
+
+nav.grid a:link,
+nav.grid a:visited
+{
+    color: black; 
+}
+
+nav.grid ul
+{
+    margin: 0px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    border-top-style: solid;
+    border-bottom-style: solid;
+    border-width: 1px;
+    border-color: rgba(128, 128, 128, 0.34);
+    font-weight: bold;
+}
+
+nav.grid li
+{
+    list-style: none;
+}
+
+nav.grid 
+{
+    background-color: white;
+}
+
+nav.grid ul li a#navTab1a
+{
+    width: 50px;
+}
+
+img#navTab1Img
+{
+	height: 120%;
+}
+
+nav.grid ul li#navTab2
+{
+    width: 100px;
+    position: relative;
+    left: 30px;    
+}
+
+nav.grid ul li#navTab3
+{
+    width: 100px;
+    position: relative;
+    left: 40px;
+}
+
+nav.grid ul li#navTab4
+{
+    width: 100px;
+    position: relative;
+    left: 40px;
+}
+
+nav.grid ul li#navTab5
+{
+    width: 200px;
+    position: relative;
+    left: 10px;    
+}
+
+header div.topStrip
+{
+    text-align: center;
+    padding: 8px;
+
+    font-family: Segoe UI Light, sans-serif, Arial;
+    font-size: 0.9em;
+
+    display: flex;
+    flex-direction: row;    
+}
+
+header div.topStrip p#infoLine
+{
+    position: relative;
+    right: 0px;
+    left: 400px;
+}
+
+header div.topStrip p#infoLine button#infoLineArrowLeft,
+header div.topStrip p#infoLine button#infoLineArrowRight
+{
+    border: none;
+    background-color: white;
+}
+
+header div.topStrip a#userLogin
+{
+    position: relative;
+    right: 0px;
+    left: 850px;
+}
+
+
+header div.topStrip a#userLogin:link,
+header div.topStrip a#userLogin:visited
+{
+    color: black; 
+}
+
+.dropdown 
+{
+    float: left;
+    overflow: hidden;
+}
+  
+.dropdown .dropbtn 
+{
+    border: none;
+    outline: none;
+    color: white;
+    padding: 0px 0px;
+    background-color: inherit;
+    
+    font-family: Segoe UI Light, sans-serif, Arial;
+    font-size: 1.2em;
+
+    margin: 0px; 
+}
+  
+.dropdown-content 
+{
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 150px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+  
+.dropdown-content a 
+{
+    float: none;
+    color: black;
+    padding: 12px 8px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+
+    font-family: Segoe UI Light, sans-serif, Arial;
+    font-size: 1.2em;
+
+}
+  
+.dropdown-content a:hover 
+{
+    background-color: #ddd;
+}
+  
+.dropdown:hover .dropdown-content 
+{
+    display: block;
+}
+
+/* Projects section */
+
+#projectsContainer {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+/* The Bubble Project Card */
+.project-card {
+  background-color: #f0f0f0; /* Light grey base */
+  border-radius: 30px;        /* "Bubble" rounded corners */
+  padding: 25px;
+  max-width: 300px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Subtle shadow */
+  
+  /* Smooth transition for background and transform */
+  transition: background-color 0.4s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover State */
+.project-card:hover {
+  background-color: #4a4a4a; /* Darker grey on hover */
+  color: #ffffff;            /* Change text to white for contrast */
+  transform: translateY(-5px); /* Subtle lift effect */
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+/* Headline styling inside card */
+.project-card h3 {
+  margin-top: 0;
+  transition: color 0.3s ease;
+}
+
+/* About me section */
+
+#aboutMeImg {
+    /*margin: top right bottom left */
+    margin: 20px auto auto 20px;
+}
+
+/* Skills section */
+
+#mySkills ul {
+  list-style-type: none; /* Hide default bullets */
+  padding-left: 1.5em;
+}
+
+#mySkills ul li {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+#mySkills ul li::before {
+  content: "\f00c"; /* Unicode for a checkmark icon */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900; /* Required for 'Solid' style icons */
+  position: absolute;
+  left: -1.5em;
+  color: #4a4a4a; /* Matches your project card hover color */
+}
+
+/* Contact me form section */
+
+fieldset#feedbackInfo legend
+{
+   color: black;
+   padding: 5px 5px;
+   font-weight: bolder;
+   font-size: 1.5em;
+}
+
+form#feedback
+{
+    width: 700px;
+    margin-left: 40px;
+    /*margin: top right bottom left */
+    margin: 20px auto 60px 0px;
+}
+
+form#feedback > fieldset
+{
+   background-color: #f0f0f0;
+   border-radius: 10px;
+   border-width: 3px;
+   flex: 1 1 300px;
+   padding: 10px 30px 30px 30px;
+   margin: 10px;
+   width: 610px;
+}
+
+textarea#feedbackBox
+{
+    margin: 10px auto 10px auto;
+    width: 590px;
+    height: 100px;    
+}
+
+div.fbFormRow
+{
+   display: flex;
+   flex-wrap: wrap;
+   margin: 10px 0px;
+   width: 600px;
+}
+
+div.fbFormRow > *
+{
+   flex: 1 1 150px;
+}
+
+div.fbFormRow > fieldset.optGroup
+{
+   border: none;
+}
+
+div.fbFormButtons
+{
+    /*margin: top right bottom left */
+    margin: 10px auto auto 390px;
+}
+
+div.fbFormButtons input
+{
+    width: 100px;
+    height: 30px;
+}
+
+/* Responsive design */
+
+/* 2. Tablets (and Large Phones in Landscape) */
+/* Targets devices 768px and up */
+@media (min-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  .project-card {
+    max-width: 45%; /* Show 2 cards per row */
+  }
+}
+
+/* 3. Desktops & Laptops */
+/* Targets devices 1024px and up */
+@media (min-width: 1024px) {
+  body {
+    max-width: 1200px;
+    margin: 0 auto; /* Center content on wide screens */
+  }
+  .project-card {
+    max-width: 30%; /* Show 3 cards per row */
+  }
+}
+
+/* 4. Large Desktops */
+/* Targets high-res monitors 1440px and up */
+@media (min-width: 1440px) {
+  h1 {
+    font-size: 3rem;
+  }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>My Personal portfolio page</title>
+    <meta name="description" content="This is a personel portfolio page">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://kit.fontawesome.com/b67b0aca2a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <header>  
+      <div class="topStrip">
+         <p id="infoLine"> 
+            <button id="infoLineArrowLeft"> <i class="fa-solid fa-angle-left"></i>  </button>
+            Welcome to my personal portfolio page!
+            <button id="infoLineArrowRight"><i class="fa-solid fa-angle-right"></i> </button>
+         </p>
+      </div>
+      <nav class="grid">
+         <ul>
+            <li id="navTab1">
+               <a id="navTab1a" href="index.html">
+                  <a class="dropbtn" href="#">Home</a>
+               </a>
+            </li>
+            <li id="navTab2">
+               <div class="dropdown">
+                  <a class="dropbtn" href="#">About Me</a>
+               </div>               
+            </li>
+            <li id="navTab3">
+               <div class="dropdown">
+                  <a class="dropbtn" href="#">Projects</a>
+               </div>
+            </li>
+            <li id="navTab4">
+               <div class="dropdown">
+                  <a class="dropbtn" href="#">Skills</a>
+               </div>
+            </li>
+            <li id="navTab5">
+               <div class="dropdown">
+                  <a class="dropbtn" href="#">Contact Form</a>
+               </div>
+            </li>
+         </ul>
+      </nav>
+   </header>
+   <section id="aboutMe">
+    <h2>
+        About Me
+    </h2>
+    <p>
+        My name is Jasper Michel. I am an aspiring web developer who strives to learn up-to-date technical skills for front end and back-end web development. <br/>
+        I am currently undergoing the Microsoft Certified Full-stack web developer course. I have gained a lot of practical knowledge so far through the videos and assignments. <br/>
+        I look forward to completing this course and applying my knowledge to accomplish real world applications.
+        <img id="aboutMeImg" src="image1.png" alt="Computer desktop setup with coding">
+    </p>
+   </section>
+   <section id="myProjects">
+    <h2>My Projects</h2>
+        <div id="projectsContainer" class="projectNotify">
+            <article class="project-card" >
+                <h3>Project One</h3>
+                <p>Front end development using HTML, CSS and Javascript for eco startup.</p>
+            </article>
+            <article class="project-card">
+                <h3>Project Two</h3>
+                <p>Backend development using C# for fashion e-commerce website</p>
+            </article>
+            <article class="project-card">
+                <h3>Project Three</h3>
+                <p>Full stack development using C# and Blazor implementing web application for boy scout group in a local school</p>
+            </article>
+        </div>
+   </section>
+   <section id="mySkills">
+    <h2>My Skills</h2>
+    <p>Here is a list of my technical skills which I have attained so far in my learning journey:</p>
+        <ul>
+            <li><span class="fa-li"><i class="fa-solid fa-code"></i></span>HTML, CSS, Javascript foundational knowledge</li>
+            <li><span class="fa-li"><i class="fa-solid fa-layer-group"></i></span>Bootstrap front end HTML/CSS framework</li>
+            <li><span class="fa-li"><i class="fa-brands fa-react"></i></span>React Javascript library framework</li>
+            <li><span class="fa-li"><i class="fa-brands fa-node-js"></i></span>NodeJS for backend development</li>
+        </ul>
+   </section>
+   <section id="contactMe">
+    <h2>Contact Me</h2>
+    <p>Please contact me using this form if you would like to keep in touch with me:</p>
+
+      <form id="feedback" action="javascript:void(0);" method="post">
+         <fieldset id="feedbackInfo">
+            <legend>Enquiry Form</legend>
+            <div class="fbFormRow">
+               <label for="name">Name</label>
+               <input name="customerName" id="name" type="text" placeholder="first and last name" required />
+            </div>
+            <div class="fbFormRow">
+               <label for="phone">Phone number</label>
+               <input name="customerPhone" id="phone" type="tel" placeholder="+65XXXXXXXX" pattern="^(?:\+65|65)?[689]\d{7}$" />
+            </div>
+            <div class="fbFormRow">
+                 <label for="mail">Email</label>
+                 <input name="customerEmail" id="mail" type="email" required />
+            </div>
+
+            <div class="fbFormRow">
+               <label for="visitWhy">General purpose of Enquiry</label>
+                <select name="enquiryTypeSelect" id="enquiryTypeSelect" alt="enquiry form enquiry type selection">
+                    <option value="" disabled selected>-- Select an option --</option>
+                    <option value="jobs">Job opportunities</option>
+                    <option value="tech-sharing">Technical sharing</option>
+                    <option value="alumni">Alumni Connection</option>
+                    <option value="others">Others</option>
+                </select>
+            </div>
+           
+            <label for="feedbackBox">Enquiry question</label> <br>
+            <textarea name="feedbackBoxText" id="feedbackBox" alt="enquiry form textbox"></textarea> 
+
+            <div class="fbFormButtons">
+               <input type="submit" value="Submit" alt="Submit form" id="formSubmit">
+               <input type="reset" value="Cancel" alt="Cancel form">
+            </div>
+      
+         </fieldset>
+      
+      </form>
+
+   </section>
+   <footer>
+      <p>Personal portfolio page of Jasper Michel. Updated on 1/3/2026.</p>
+   </footer>
+
+</body>
+<script src="script.js"></script>
+</html>
